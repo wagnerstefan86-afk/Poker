@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>APC Turnierverwaltung</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header id="app-header" class="hidden">
+  <div class="header-inner">
+    <span class="header-logo">♠ APC Turnierverwaltung</span>
+    <nav id="main-nav"></nav>
+    <button class="btn btn-ghost" id="btn-logout">Abmelden</button>
+  </div>
+</header>
+
+<main id="app-root">
+  <!-- views rendered here -->
+</main>
+
+<div id="toast-container"></div>
+<div id="modal-overlay" class="hidden">
+  <div id="modal-box">
+    <button id="modal-close" class="btn btn-ghost modal-close-btn">✕</button>
+    <div id="modal-content"></div>
+  </div>
+</div>
+
+<script src="/app.js"></script>
+</body>
+</html>
